@@ -58,6 +58,12 @@ if [ "$CATEGORY" = "Bangumi" ]; then
     exit 0
 fi
 
+if [ "$CATEGORY" = "Sonarr" ]; then
+    log "Category is Bangumi. Skipping hardlink creation."
+    log "--- End of Torrent Completion ---"
+    exit 0
+fi
+
 # Define the target base directory
 TARGET_BASE="/videos/${CATEGORY}"
 
